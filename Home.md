@@ -12,6 +12,12 @@ EMU64X Rev-2.0 Lisa
 
     CPP Security
 
+
+   **Interface Lineage II Classic 2.0**
+
+![](https://i.imgur.com/gMuvarp.png)
+
+
 Characteristics:
 
     Traffic encryption. You can prevent the OutGame server bots;
