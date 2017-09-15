@@ -58,7 +58,7 @@ Protection in System (Include) AntiDDoS, Anti_Syn_FLood_TCP, Anti_Syn_FLood_UDP,
 
     **MAIN MODS**
 
-    Hidden and encrypted files
+    Hidden and encrypted files ![](https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Approve_icon.svg/240px-Approve_icon.svg.png)
 
     BuffViPCard & BuffPetViP
 
