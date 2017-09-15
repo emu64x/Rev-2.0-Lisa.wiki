@@ -9,11 +9,11 @@ Welcome to the Rev-2.0-Lisa wiki! **ADISTUDIO**
  Pacther with support for 
  (Windows, Linux & Mac), 24/7 Server Support, 24/7 Support for Client Mode (Windows, Linux &   Mac)!
 
-    ANTICHEAT SYSTEM
+    **ANTICHEAT SYSTEM**
 
-    CastGuard, LameGuard, nProtect, Protection HWID
+    _CastGuard, LameGuard, nProtect, Protection HWID_
 
-    CPP Security
+    _CPP Security_
 
 
    **Interface Lineage II Classic 2.0**
