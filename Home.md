@@ -1,6 +1,6 @@
 Welcome to the Rev-2.0-Lisa wiki! **ADISTUDIO**
 
-EMU64X Rev-2.0 Lisa
+**EMU64X Rev-2.0 Lisa**
 
     ## Total Protection
 
@@ -41,7 +41,7 @@ Protection in System (Include) AntiDDoS, Anti_Syn_FLood_TCP, Anti_Syn_FLood_UDP,
  ![](https://i.imgur.com/fbsE0Kt.jpg)
 
  **DDOS PROOF**
-_  Fast Connection Limit_
+  _Fast Connection Limit_
   _Normal Connection Time_
   _Fast Connection Time_
   _Max Connection PerIP_
