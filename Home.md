@@ -4,8 +4,8 @@ Welcome to the Rev-2.0-Lisa wiki! **ADISTUDIO**
 
     ## Total Protection !
 
-    Updates for free every Wednesday
-    Geodata, Pathnode, Free Support, Installation & Free Setup, IP Hider, Automatic Donation Panel, Pacther with support for (Windows, Linux & Mac), 24/7 Server Support, 24/7 Support for Client Mode (Windows, Linux & Mac)!
+    1. Updates for free every Wednesday
+1.     Geodata, Pathnode, Free Support, Installation & Free Setup, IP Hider, Automatic Donation Panel, Pacther with support for (Windows, Linux & Mac), 24/7 Server Support, 24/7 Support for Client Mode (Windows, Linux & Mac)!
 
     ANTICHEAT SYSTEM
 
@@ -20,7 +20,7 @@ Welcome to the Rev-2.0-Lisa wiki! **ADISTUDIO**
 ![](https://i.imgur.com/stsEbyL.jpg)
 
 
-Characteristics:
+ **Characteristics**
 
 > Traffic encryption. You can prevent the OutGame server bots;
 > Protection against the introduction of programs to modify traffic games (l2phx, WPF and various modifications thereof);
