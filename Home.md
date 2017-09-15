@@ -26,6 +26,8 @@ Facebook: https://www.facebook.com/studiodeveloping
 
 ![](https://i.imgur.com/gMuvarp.png)
 ![](https://i.imgur.com/stsEbyL.jpg)
+![](https://i.imgur.com/tu462KF.png)
+![](https://i.imgur.com/hAWG2Jm.png)
 
 
  **Characteristics**
