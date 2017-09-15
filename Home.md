@@ -11,9 +11,12 @@ Welcome to the Rev-2.0-Lisa wiki! **ADISTUDIO**
 
     **ANTICHEAT SYSTEM**
 
-    _CastGuard, LameGuard, nProtect, Protection HWID_
+    CastGuard, LameGuard, nProtect, Protection HWID
+    CPP Security
+***
 
-    _CPP Security_
+
+    ![](http://upload.wikimedia.org/wikipedia/vi/9/92/GameGuard_Splash_NF.jpg)
 
 
    **Interface Lineage II Classic 2.0**
