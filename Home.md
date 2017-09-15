@@ -1,4 +1,5 @@
 Welcome to the Rev-2.0-Lisa wiki! **ADISTUDIO**
+Facebook: https://www.facebook.com/studiodeveloping
 
 **EMU64X Rev-2.0 Lisa** 
 
