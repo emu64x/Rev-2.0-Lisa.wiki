@@ -1,0 +1,174 @@
+Welcome to the Rev-2.0-Lisa wiki!
+
+
+
+Snake64x
+adistudio edited this page on 6 Jun · 4 revisions
+Pages 2
+
+    Home
+    Snake64x
+
+Clone this wiki locally
+
+    Total Protection
+
+    / Free updates, Geodata, Pathnode, Free Support, Installation & Free Setup, IP Hider, Automatic Donation Panel, Pacther with support for (Windows, Linux & Mac), 24/7 Server Support, 24/7 Support for Client Mode (Windows, Linux & Mac)!
+
+    ANTICHEAT SYSTEM
+
+    CastGuard, LameGuard, nProtect, Protection HWID
+
+    CPP Security
+
+Characteristics:
+
+    Traffic encryption. You can prevent the OutGame server bots;
+    Protection against the introduction of programs to modify traffic games (l2phx, WPF and various modifications thereof);
+    clickers Prevent known type l2control, ACP, and the like;
+    bot InGame lock;
+    Prohibition of HWID implementation (iron ban). The algorithm allows you to uniquely identify it from any computer performing scenario for this character. Each entry character is recorded in a separate file, allowing you to quickly and unambiguously find burglary accounts and punish all your cartoons;
+    Implementation of a flexible protection system configurations through the game server settings.
+    Ability to limit the number of windows by playing with a computer. There is the ability to allow any number of windows to individual players (in the form of GM commands or entries in the database table)
+    link system accounts or characters in the Iron ID. There is the ability to allow any number of IDs to the selected player (via an entry in the database or GM team table)
+    Ability to add new malicious programs to the zaprepreschennyh list (through the configuration of the game server)
+    Prevent folder changes.
+    user logging attempts to enter the game with proscribed programs. The penalties may be: A) no B) server kick C) prohibition D) the prohibition of iron
+
+Protection in System (Include) AntiDDoS, Anti_Syn_FLood_TCP, Anti_Syn_FLood_UDP, Protect your Remote Desktop (RDP), MSSQL, Anti-Exploit, Protect Windows FTP
+
+L2ServerManager ADIStudio
+
+    MAIN MODS
+
+    Hidden and encrypted files
+
+    Updates Free
+
+    Geodata
+
+    Pathnode
+
+    Free support
+
+    IP Hidden
+
+    Auto Donation Panel
+
+    Remote Class Master
+
+    PvP and PK Color
+
+    PrivateStoreZone
+
+    Offline Shop & Craft
+
+    Npc Attackable
+
+    Npc Polymorph
+
+    Block Player Flag use Gatekeeper
+
+    Siege Winer
+
+    Premium system
+
+    Offline
+
+    Clan Full
+
+    Barakiel Nobless
+
+    Barakiel Nobless Party
+
+    Mention
+
+    Wyvern protection's
+
+    Restart System
+
+    Npc Augment Item
+
+    Remove All Subclass items
+
+    Show Npc Crest
+
+    Buffer System
+
+    PvPs to Build a Store
+
+    Mod Fast Augment Npc
+
+    Mod Siege Register Npc
+
+    Mod NPC Boss Info
+
+    Core Npc Buffer
+
+    Flag Zone
+
+    Announce PvP - Pk
+
+    Rec Item
+
+    Custom Spawn Class
+
+    Classes Balance
+
+    Pvp Mount shop
+
+    Address when boss dies
+
+    Event Achievements
+
+    Space Restriction for Stores
+
+    Clan Announce
+
+    Personal Menu
+    EVENTS
+
+    Seven Signs 100%
+
+    Olympiad 100%
+
+    CaptureTeamFlag 100%
+
+    DeathMatch 100%
+
+    TeamVsTeam 100%
+
+    LastHero 100%
+    GRAND BOSS
+
+    Queen Ant 100%
+
+    Core 100%
+
+    Zaken 100%
+
+    Orfen 100%
+
+    Sailren 100%
+
+    Antharas 100%
+
+    Valakas 100%
+
+    Baium 100%
+
+    Van Halter 100%
+
+    Frintezza 100%
+    ADIGUARD - PROTECTION - FREE IN REVIEW PURCHASE!
+
+    Package cutting protection
+
+    Network Traffic Encryption
+
+    Emulated keypads
+
+    Hostname login server
+
+    Customer enhancements in the game.
+
