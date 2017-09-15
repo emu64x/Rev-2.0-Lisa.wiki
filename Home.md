@@ -22,19 +22,19 @@ Welcome to the Rev-2.0-Lisa wiki! **ADISTUDIO**
 
 Characteristics:
 
-    * Traffic encryption. You can prevent the OutGame server bots;
-*     Protection against the introduction of programs to modify traffic games (l2phx, WPF and various modifications thereof);
-*     clickers Prevent known type l2control, ACP, and the like;
-*     bot InGame lock;
-*     Prohibition of HWID implementation (iron ban). The algorithm allows you to uniquely identify it from any computer performing scenario for this character. Each entry character is recorded in a separate file, allowing you to quickly and unambiguously find burglary accounts and punish all your cartoons;
-*     Implementation of a flexible protection system configurations through the game server settings.
-*     Ability to limit the number of windows by playing with a computer. There is the ability to allow any number of windows to individual players (in the form of GM commands or entries in the database table)
-*     link system accounts or characters in the Iron ID. There is the ability to allow any number of IDs to the selected player (via an entry in the database or GM team table)
-*     Ability to add new malicious programs to the zaprepreschennyh list (through the configuration of the game server)
-*     Prevent folder changes.
-*     user logging attempts to enter the game with proscribed programs. The penalties may be: A) no B) server kick C) prohibition D) the prohibition of iron
+>     * Traffic encryption. You can prevent the OutGame server bots;
+> *     Protection against the introduction of programs to modify traffic games (l2phx, WPF and various modifications thereof);
+> *     clickers Prevent known type l2control, ACP, and the like;
+> *     bot InGame lock;
+> *     Prohibition of HWID implementation (iron ban). The algorithm allows you to uniquely identify it from any computer performing scenario for this character. Each entry character is recorded in a separate file, allowing you to quickly and unambiguously find burglary accounts and punish all your cartoons;
+> *     Implementation of a flexible protection system configurations through the game server settings.
+> *     Ability to limit the number of windows by playing with a computer. There is the ability to allow any number of windows to individual players (in the form of GM commands or entries in the database table)
+> *     link system accounts or characters in the Iron ID. There is the ability to allow any number of IDs to the selected player (via an entry in the database or GM team table)
+> *     Ability to add new malicious programs to the zaprepreschennyh list (through the configuration of the game server)
+> *     Prevent folder changes.
+> *     user logging attempts to enter the game with proscribed programs. The penalties may be: A) no B) server kick C) prohibition D) the prohibition of iron
 
-Protection in System (Include) AntiDDoS, Anti_Syn_FLood_TCP, Anti_Syn_FLood_UDP, Protect your Remote Desktop (RDP), MSSQL, Anti-Exploit, Protect Windows FTP
+> Protection in System (Include) AntiDDoS, Anti_Syn_FLood_TCP, Anti_Syn_FLood_UDP, Protect your Remote Desktop (RDP), MSSQL, Anti-Exploit, Protect Windows FTP
 
 
  **Events Like L2OFF**
@@ -58,7 +58,7 @@ Protection in System (Include) AntiDDoS, Anti_Syn_FLood_TCP, Anti_Syn_FLood_UDP,
 
     **MAIN MODS**
 
-    Hidden and encrypted files ![](https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Approve_icon.svg/240px-Approve_icon.svg.png)
+    Hidden and encrypted files
 
     BuffViPCard & BuffPetViP
 
