@@ -13,10 +13,11 @@ Welcome to the Rev-2.0-Lisa wiki! **ADISTUDIO**
 
     CastGuard, LameGuard, nProtect, Protection HWID
     CPP Security
+   
+![https://i.imgur.com/mlD1aAU.jpg](https://i.imgur.com/mlD1aAU.jpg)
+
 ***
 
-
-    ![](https://i.imgur.com/mlD1aAU.jpg)
 
 
    **Interface Lineage II Classic 2.0**
