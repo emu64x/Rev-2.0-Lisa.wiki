@@ -16,7 +16,7 @@ Welcome to the Rev-2.0-Lisa wiki! **ADISTUDIO**
 ***
 
 
-    ![](http://upload.wikimedia.org/wikipedia/vi/9/92/GameGuard_Splash_NF.jpg)
+    ![](https://i.imgur.com/mlD1aAU.jpg)
 
 
    **Interface Lineage II Classic 2.0**
