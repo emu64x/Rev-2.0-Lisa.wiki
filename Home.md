@@ -62,9 +62,13 @@ Facebook: https://www.facebook.com/studiodeveloping
   **Ban for using bots like:** L2W, L2Divine, L2NET ...
  ![](https://i.imgur.com/8OFXHjW.png)
 
-    # L2ServerManager ADIStudio
+  **Menu Console** 
+  Using .menu
+  ![](blob:https://imgur.com/24998db4-ea48-4234-8ee8-68f494462b6d)
+  
+  # L2ServerManager ADIStudio
 
-    **MAIN MODS**
+  **MAIN MODS**
 
     Hidden and encrypted files
 
