@@ -162,6 +162,9 @@ L2ServerManager ADIStudio
 
     Van Halter 100%
 
+    DDOS PROOF
+    ![](https://i.imgur.com/8OFXHjW.png)
+
     Frintezza 100%
     ADIGUARD - PROTECTION - FREE IN REVIEW PURCHASE!
 
