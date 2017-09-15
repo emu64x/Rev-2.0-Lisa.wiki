@@ -48,6 +48,8 @@ Protection in System (Include) AntiDDoS, Anti_Syn_FLood_TCP, Anti_Syn_FLood_UDP,
   _Enable Card Protection_
   _Card Mode_
   _Inactive TimeOut_
+  _UnknownPacketPerSession_
+  _CheckSystemParam_
 
   Ban for using bots like: L2W, L2Divine, L2NET ...
  ![](https://i.imgur.com/8OFXHjW.png)
