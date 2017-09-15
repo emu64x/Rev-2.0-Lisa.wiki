@@ -41,6 +41,14 @@ Protection in System (Include) AntiDDoS, Anti_Syn_FLood_TCP, Anti_Syn_FLood_UDP,
  ![](https://i.imgur.com/fbsE0Kt.jpg)
 
  **DDOS PROOF**
+_  Fast Connection Limit_
+  _Normal Connection Time_
+  _Fast Connection Time_
+  _Max Connection PerIP_
+  _Enable Card Protection_
+  _Card Mode_
+  _Inactive TimeOut_
+
  ![](https://i.imgur.com/8OFXHjW.png)
 
 L2ServerManager ADIStudio
