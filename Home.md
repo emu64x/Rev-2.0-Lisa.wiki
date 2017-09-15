@@ -62,6 +62,16 @@ L2ServerManager ADIStudio
 
     BuffViPCard & BuffPetViP
 
+    Payment from WeB
+
+    Manager HWID
+
+    AltNewCharAlwaysIsNewbie
+
+    SafeReboot
+
+    SameIPOnEvents
+
     Updates Free
 
     Geodata
