@@ -64,7 +64,7 @@ Facebook: https://www.facebook.com/studiodeveloping
 
   **Menu Console** 
   Using .menu
-  ![](blob:https://imgur.com/24998db4-ea48-4234-8ee8-68f494462b6d)
+  ![https://i.imgur.com/HTbEPpW.png](https://i.imgur.com/HTbEPpW.png)
   
   # L2ServerManager ADIStudio
 
