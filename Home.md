@@ -40,6 +40,9 @@ Protection in System (Include) AntiDDoS, Anti_Syn_FLood_TCP, Anti_Syn_FLood_UDP,
  **Events Like L2OFF**
  ![](https://i.imgur.com/fbsE0Kt.jpg)
 
+ **DDOS PROOF**
+ ![](https://i.imgur.com/8OFXHjW.png)
+
 L2ServerManager ADIStudio
 
     MAIN MODS
@@ -161,9 +164,6 @@ L2ServerManager ADIStudio
     Baium 100%
 
     Van Halter 100%
-
-    DDOS PROOF
-    ![](https://i.imgur.com/8OFXHjW.png)
 
     Frintezza 100%
     ADIGUARD - PROTECTION - FREE IN REVIEW PURCHASE!
