@@ -1,8 +1,8 @@
 Welcome to the Rev-2.0-Lisa wiki! **ADISTUDIO**
 
-**EMU64X Rev-2.0 Lisa**
+**EMU64X Rev-2.0 Lisa** 
 
-    ## Total Protection 
+    ## Total Protection ![](http://3.bp.blogspot.com/-TveMBxzVNOc/T-S-PiXb6WI/AAAAAAAABOI/XIvUX4g2lS0/s1600/OK_Bonito%5B1%5D.jpg)
 
     Updates for free every Wednesday
     Geodata, Pathnode, Free Support, Installation & Free Setup, IP Hider, Automatic Donation Panel, Pacther with support for (Windows, Linux & Mac), 24/7 Server Support, 24/7 Support for Client Mode (Windows, Linux & Mac)!
