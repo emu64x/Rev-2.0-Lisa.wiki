@@ -1,17 +1,8 @@
 Welcome to the Rev-2.0-Lisa wiki!
 
+EMU64X Rev-2.0 Lisa
 
-
-Snake64x
-adistudio edited this page on 6 Jun · 4 revisions
-Pages 2
-
-    Home
-    Snake64x
-
-Clone this wiki locally
-
-    Total Protection
+    ## Total Protection
 
     / Free updates, Geodata, Pathnode, Free Support, Installation & Free Setup, IP Hider, Automatic Donation Panel, Pacther with support for (Windows, Linux & Mac), 24/7 Server Support, 24/7 Support for Client Mode (Windows, Linux & Mac)!
 
