@@ -51,7 +51,7 @@ Protection in System (Include) AntiDDoS, Anti_Syn_FLood_TCP, Anti_Syn_FLood_UDP,
   _UnknownPacketPerSession_
   _CheckSystemParam_
 
-  Ban for using bots like: L2W, L2Divine, L2NET ...
+  **Ban for using bots like:** L2W, L2Divine, L2NET ...
  ![](https://i.imgur.com/8OFXHjW.png)
 
 L2ServerManager ADIStudio
@@ -88,7 +88,7 @@ L2ServerManager ADIStudio
 
     PvP and PK Color
 
-    PrivateStoreZone
+    Private StoreZone
 
     Offline Shop & Craft
 
@@ -110,7 +110,7 @@ L2ServerManager ADIStudio
 
     Barakiel Nobless Party
 
-    Mention
+    Pention
 
     Wyvern protection's
 
@@ -144,8 +144,6 @@ L2ServerManager ADIStudio
 
     Classes Balance
 
-    Pvp Mount shop
-
     Address when boss dies
 
     Event Achievements
@@ -155,7 +153,8 @@ L2ServerManager ADIStudio
     Clan Announce
 
     Personal Menu
-    EVENTS
+
+    **EVENTS**
 
     Seven Signs 100%
 
@@ -168,7 +167,8 @@ L2ServerManager ADIStudio
     TeamVsTeam 100%
 
     LastHero 100%
-    GRAND BOSS
+
+    **GRAND BOSS**
 
     Queen Ant 100%
 
@@ -189,7 +189,8 @@ L2ServerManager ADIStudio
     Van Halter 100%
 
     Frintezza 100%
-    ADIGUARD - PROTECTION - FREE IN REVIEW PURCHASE!
+
+    **ADIGUARD - PROTECTION - FREE IN REVIEW PURCHASE!**
 
     Package cutting protection
 
