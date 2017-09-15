@@ -21,6 +21,7 @@ Welcome to the Rev-2.0-Lisa wiki! **ADISTUDIO**
 
 
    **Interface Lineage II Classic 2.0**
+   Let your interlude project more stylish with our modern interface line for Interlude!
 
 ![](https://i.imgur.com/gMuvarp.png)
 ![](https://i.imgur.com/stsEbyL.jpg)
