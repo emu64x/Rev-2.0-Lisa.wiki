@@ -1,7 +1,7 @@
-Welcome to the Rev-2.0-Lisa wiki! **ADISTUDIO**
+Welcome to the Rev-2.0-Lisa Interlude C6 wiki! **ADISTUDIO**
 Facebook: https://www.facebook.com/studiodeveloping
 
-**EMU64X Rev-2.0 Lisa** 
+**EMU64X Rev-2.0 Lisa Interlude C6** 
 
  ## Total Protection !
 
