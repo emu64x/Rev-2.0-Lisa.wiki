@@ -36,6 +36,10 @@ Characteristics:
 
 Protection in System (Include) AntiDDoS, Anti_Syn_FLood_TCP, Anti_Syn_FLood_UDP, Protect your Remote Desktop (RDP), MSSQL, Anti-Exploit, Protect Windows FTP
 
+
+ **Events Like L2OFF**
+ ![](https://i.imgur.com/fbsE0Kt.jpg)
+
 L2ServerManager ADIStudio
 
     MAIN MODS
