@@ -1,5 +1,7 @@
 Loading.... We're working on our emulators!
 
+### ADIProtection.dll - Anti-Cheat protection system with automatic banning for invalid or modified packages!
+
 ![](https://i.imgur.com/pZFljfP.jpg)
 
 ### GSHOP Flexible, with AntiFlood protection!
