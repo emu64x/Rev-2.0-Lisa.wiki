@@ -1,6 +1,8 @@
 Loading.... We're working on our emulators!
 
-> ### ADIProtection.dll
+> Package 1.2.6 or 1.3.1 Classic PTS Official SQL Files
+
+### ADIProtection.dll
 > Anti-Cheat protection system with automatic banning for invalid or modified packages!
 
 ![](https://i.imgur.com/pZFljfP.jpg)
