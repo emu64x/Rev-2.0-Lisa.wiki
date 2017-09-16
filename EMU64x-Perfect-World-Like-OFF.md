@@ -1,6 +1,6 @@
 Loading.... We're working on our emulators!
 
-**GSHOP ** Flexible, with AntiFlood protection!
+# GSHOP Flexible, with AntiFlood protection!
 
 ![](https://i.imgur.com/pb5e2y1.png)
 
