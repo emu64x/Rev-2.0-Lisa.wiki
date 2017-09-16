@@ -1,3 +1,3 @@
 Loading....
 
-![](https://i.imgur.com/kiRR059.png)
+![](https://orig00.deviantart.net/67ac/f/2013/226/4/3/logo_grand_chase_eternal_by_iusribeiro-d6gnuvr.png)
