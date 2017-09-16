@@ -1,4 +1,4 @@
-Loading.... We're working on our emulators!
+Our pack is 100% worked and tested, we install in 24 hours in your VPS or Dedicated with protection CFG, APF & DDoS Deflate.
 
 > Package 1.2.6 or 1.3.1 Classic PTS Official SQL Files
 
