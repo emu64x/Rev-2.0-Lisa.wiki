@@ -44,6 +44,10 @@ Facebook: https://www.facebook.com/studiodeveloping
 > Prevent folder changes.
 > user logging attempts to enter the game with proscribed programs. The penalties may be: A) no B) server kick C) prohibition D) the prohibition of iron
 
+
+### MSSQL Server - SQL 2008 R2
+![](https://i.imgur.com/w1LPDKR.png)
+
 > Protection in System (Include) AntiDDoS, Anti_Syn_FLood_TCP, Anti_Syn_FLood_UDP, Protect your Remote Desktop (RDP), MSSQL, Anti-Exploit, Protect Windows FTP
 
 
@@ -175,9 +179,6 @@ Facebook: https://www.facebook.com/studiodeveloping
     Clan Announce
 
     Personal Menu
-
-    ### MSSQL Server - SQL 2008 R2
-    ![](https://i.imgur.com/w1LPDKR.png)
 
     **EVENTS**
 
