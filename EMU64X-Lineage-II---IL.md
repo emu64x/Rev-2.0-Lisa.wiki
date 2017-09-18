@@ -68,6 +68,10 @@ Facebook: https://www.facebook.com/studiodeveloping
   Using .menu
 
   ![https://i.imgur.com/HTbEPpW.png](https://i.imgur.com/HTbEPpW.png)
+
+  ### Debug Manager Packet
+  ![](https://i.imgur.com/fajzJnj.png)
+  
   
   # L2ServerManager ADIStudio
 
