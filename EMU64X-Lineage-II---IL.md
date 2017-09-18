@@ -70,6 +70,9 @@ Facebook: https://www.facebook.com/studiodeveloping
   ![https://i.imgur.com/HTbEPpW.png](https://i.imgur.com/HTbEPpW.png)
 
   ### Debug Manager Packet
+  **For Developers**
+  Developer Debug, Debug Path, Log Send Packetsm Log Recive Packets, ShowNotRegQuest.
+
   ![](https://i.imgur.com/fajzJnj.png)
   
   
