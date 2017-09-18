@@ -45,8 +45,8 @@ Facebook: https://www.facebook.com/studiodeveloping
 > user logging attempts to enter the game with proscribed programs. The penalties may be: A) no B) server kick C) prohibition D) the prohibition of iron
 
 
-### MSSQL Server - SQL 2008 R2
-![](https://i.imgur.com/w1LPDKR.png)
+  ### MSSQL Server - SQL 2008 R2 or MYSQL 5.5+
+  ![](https://i.imgur.com/OKwjFfu.png)
 
 > Protection in System (Include) AntiDDoS, Anti_Syn_FLood_TCP, Anti_Syn_FLood_UDP, Protect your Remote Desktop (RDP), MSSQL, Anti-Exploit, Protect Windows FTP
 
