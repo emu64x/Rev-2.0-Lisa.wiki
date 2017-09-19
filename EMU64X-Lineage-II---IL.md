@@ -10,13 +10,13 @@ Facebook: https://www.facebook.com/studiodeveloping
  Pacther with support for 
  (Windows, Linux & Mac), 24/7 Server Support, 24/7 Support for Client Mode (Windows, Linux &   Mac)!
 
-    ### ANTICHEAT SYSTEM
+   ANTICHEAT SYSTEM
 
     CastGuard, LameGuard, nProtect, Protection HWID
     CPP Security
      
-    ### LameGuard Source: https://github.com/emu64x/LameGuard-Emu64x/blob/master/src.zip
-    ### CcpGuard Source: https://github.com/emu64x/cppGuard-Lin2Emu64x/blob/master/src.zip
+    LameGuard Source: https://github.com/emu64x/LameGuard-Emu64x/blob/master/src.zip
+    CcpGuard Source: https://github.com/emu64x/cppGuard-Lin2Emu64x/blob/master/src.zip
    
 ![https://i.imgur.com/mlD1aAU.jpg](https://i.imgur.com/mlD1aAU.jpg)
 
