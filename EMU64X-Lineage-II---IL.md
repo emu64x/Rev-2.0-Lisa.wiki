@@ -39,6 +39,12 @@ Facebook: https://www.facebook.com/studiodeveloping
 > Protection against the introduction of programs to modify traffic games (l2phx, WPF and various modifications thereof);
 > clickers Prevent known type l2control, ACP, and the like;
 > bot InGame lock;
+
+  ### SYSTEM LICENSE
+![](https://i.imgur.com/h0RKiJu.png)
+![](https://i.imgur.com/qaiTJZ3.jpg)
+
+
 > Prohibition of HWID implementation (iron ban). The algorithm allows you to uniquely identify it from any computer performing scenario for this character. Each entry character is recorded in a separate file, allowing you to quickly and unambiguously find burglary accounts and punish all your cartoons;
 > Implementation of a flexible protection system configurations through the game server settings.
 > Ability to limit the number of windows by playing with a computer. There is the ability to allow any number of windows to individual players (in the form of GM commands or entries in the database table)
