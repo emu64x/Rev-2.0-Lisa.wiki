@@ -42,7 +42,7 @@ Facebook: https://www.facebook.com/studiodeveloping
 
   ### SYSTEM LICENSE
 ![](https://i.imgur.com/h0RKiJu.png)
-![](https://i.imgur.com/qaiTJZ3.jpg)
+![](https://i.imgur.com/rjymrZr.png)
 
 
 > Prohibition of HWID implementation (iron ban). The algorithm allows you to uniquely identify it from any computer performing scenario for this character. Each entry character is recorded in a separate file, allowing you to quickly and unambiguously find burglary accounts and punish all your cartoons;
