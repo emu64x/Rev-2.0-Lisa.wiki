@@ -30,26 +30,39 @@ Option # 3: Setting rules
 * Rules for IP Tables on the Internet a lot, but not all you need.
 * I used the rules with allcheats, which were created specifically for the la2 server.
 
-#!/bin/sh
-IPT=/sbin/iptables
-UNIPORTS="1024:65535"
-INET_IFACE="eth0"
+* #!/bin/sh
+* IPT=/sbin/iptables
+* UNIPORTS="1024:65535"
+* INET_IFACE="eth0"
 
-$IPT -F
-$IPT -X
-$IPT -A INPUT -i lo -j ACCEPT
-$IPT -A OUTPUT -o lo -j ACCEPT
-$IPT -A OUTPUT -o eth0 -j ACCEPT
-$IPT -A INPUT -i eth0 -p tcp --dport 22 -j ACCEPT
-$IPT -A INPUT -i eth0 -p tcp --dport 2106 -j ACCEPT
-$IPT -A INPUT -i eth0 -p tcp --dport 3306 -j ACCEPT
-$IPT -A INPUT -i eth0 -p tcp --dport 7777 -j ACCEPT
-$IPT -A INPUT -p ICMP -i eth0 -j ACCEPT
-$IPT -A INPUT -p tcp -m tcp -i $INET_IFACE --dport 1024:65353 --sport 53 -j ACCE
-PT
-$IPT -A INPUT -p tcp -m tcp -m multiport -i $INET_IFACE --dport 1024:65535 -j AC
-CEPT --sports 80,443 ! --syn
-$IPT -A INPUT -p tcp -m tcp -i $INET_IFACE --dport 1024:65535 --sport 21 -j ACCE
-PT ! --syn
-$IPT -A INPUT -i eth0 -p tcp --dport 2106 -m state --state NEW -m connlimit --connlimit-above 20 -j REJECT
-$IPT -P INPUT DROP
+* $IPT -F
+* $IPT -X
+* $IPT -A INPUT -i lo -j ACCEPT
+* $IPT -A OUTPUT -o lo -j ACCEPT
+* $IPT -A OUTPUT -o eth0 -j ACCEPT
+* $IPT -A INPUT -i eth0 -p tcp --dport 22 -j ACCEPT
+* $IPT -A INPUT -i eth0 -p tcp --dport 2106 -j ACCEPT
+* $IPT -A INPUT -i eth0 -p tcp --dport 3306 -j ACCEPT
+* $IPT -A INPUT -i eth0 -p tcp --dport 7777 -j ACCEPT
+* $IPT -A INPUT -p ICMP -i eth0 -j ACCEPT
+* $IPT -A INPUT -p tcp -m tcp -i $INET_IFACE --dport 1024:65353 --sport 53 -j ACCE
+* PT
+* $IPT -A INPUT -p tcp -m tcp -m multiport -i $INET_IFACE --dport 1024:65535 -j AC
+* CEPT --sports 80,443 ! --syn
+* $IPT -A INPUT -p tcp -m tcp -i $INET_IFACE --dport 1024:65535 --sport 21 -j ACCE
+* PT ! --syn
+* $IPT -A INPUT -i eth0 -p tcp --dport 2106 -m state --state NEW -m connlimit --connlimit-above 20 -j REJECT
+* $IPT -P INPUT DROP
+
+Warning: the script only works for eth0
+
+* Establish these rules
+* Create a .sh file
+* Let it be located here: /root/server/ipt.sh
+* Fill it with our rules (see above)
+* We give him the right to execute:
+* Enter: cd /root/server
+* Enter: chmod +x ipt.sh
+* And run:
+* Enter: sh ./ipt.sh
+Everything, your server is completely ready.
