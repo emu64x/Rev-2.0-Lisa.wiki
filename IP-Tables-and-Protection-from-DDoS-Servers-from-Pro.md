@@ -30,29 +30,29 @@ Option # 3: Setting rules
 * Rules for IP Tables on the Internet a lot, but not all you need.
 * I used the rules with allcheats, which were created specifically for the la2 server.
 
-* #!/bin/sh
-* IPT=/sbin/iptables
-* UNIPORTS="1024:65535"
-* INET_IFACE="eth0"
+`**_****#!/bin/sh****_**`
+`**_****IPT=/sbin/iptables****_**`
+`**_****UNIPORTS="1024:65535"****_**`
+`**_****INET_IFACE="eth0"****_**`
 
-* $IPT -F
-* $IPT -X
-* $IPT -A INPUT -i lo -j ACCEPT
-* $IPT -A OUTPUT -o lo -j ACCEPT
-* $IPT -A OUTPUT -o eth0 -j ACCEPT
-* $IPT -A INPUT -i eth0 -p tcp --dport 22 -j ACCEPT
-* $IPT -A INPUT -i eth0 -p tcp --dport 2106 -j ACCEPT
-* $IPT -A INPUT -i eth0 -p tcp --dport 3306 -j ACCEPT
-* $IPT -A INPUT -i eth0 -p tcp --dport 7777 -j ACCEPT
-* $IPT -A INPUT -p ICMP -i eth0 -j ACCEPT
-* $IPT -A INPUT -p tcp -m tcp -i $INET_IFACE --dport 1024:65353 --sport 53 -j ACCE
-* PT
-* $IPT -A INPUT -p tcp -m tcp -m multiport -i $INET_IFACE --dport 1024:65535 -j AC
-* CEPT --sports 80,443 ! --syn
-* $IPT -A INPUT -p tcp -m tcp -i $INET_IFACE --dport 1024:65535 --sport 21 -j ACCE
-* PT ! --syn
-* $IPT -A INPUT -i eth0 -p tcp --dport 2106 -m state --state NEW -m connlimit --connlimit-above 20 -j REJECT
-* $IPT -P INPUT DROP
+`**_****$IPT -F****_**`
+`**_****$IPT -X****_**`
+`**_****$IPT -A INPUT -i lo -j ACCEPT****_**`
+`**_****$IPT -A OUTPUT -o lo -j ACCEPT****_**`
+`**_****$IPT -A OUTPUT -o eth0 -j ACCEPT****_**`
+`**_****$IPT -A INPUT -i eth0 -p tcp --dport 22 -j ACCEPT****_**`
+`**_****$IPT -A INPUT -i eth0 -p tcp --dport 2106 -j ACCEPT****_**`
+`**_****$IPT -A INPUT -i eth0 -p tcp --dport 3306 -j ACCEPT****_**`
+`**_****$IPT -A INPUT -i eth0 -p tcp --dport 7777 -j ACCEPT****_**`
+`**_****$IPT -A INPUT -p ICMP -i eth0 -j ACCEPT****_**`
+`**_****$IPT -A INPUT -p tcp -m tcp -i $INET_IFACE --dport 1024:65353 --sport 53 -j ACCE****_**`
+`**_****PT****_**`
+`**_****$IPT -A INPUT -p tcp -m tcp -m multiport -i $INET_IFACE --dport 1024:65535 -j AC****_**`
+`**_****CEPT --sports 80,443 ! --syn****_**`
+`**_****$IPT -A INPUT -p tcp -m tcp -i $INET_IFACE --dport 1024:65535 --sport 21 -j ACCE****_**`
+`**_****PT ! --syn****_**`
+`**_****$IPT -A INPUT -i eth0 -p tcp --dport 2106 -m state --state NEW -m connlimit --connlimit-above 20 -j REJECT****_**`
+`**_****$IPT -P INPUT DROP****_**`
 
 Warning: the script only works for eth0
 
