@@ -30,7 +30,7 @@ Option # 3: Setting rules
 * Rules for IP Tables on the Internet a lot, but not all you need.
 * I used the rules with allcheats, which were created specifically for the la2 server.
 
-`#!/bin/sh
+#!/bin/sh
 IPT=/sbin/iptables
 UNIPORTS="1024:65535"
 INET_IFACE="eth0"
@@ -52,4 +52,4 @@ CEPT --sports 80,443 ! --syn
 $IPT -A INPUT -p tcp -m tcp -i $INET_IFACE --dport 1024:65535 --sport 21 -j ACCE
 PT ! --syn
 $IPT -A INPUT -i eth0 -p tcp --dport 2106 -m state --state NEW -m connlimit --connlimit-above 20 -j REJECT
-$IPT -P INPUT DROP`
+$IPT -P INPUT DROP
