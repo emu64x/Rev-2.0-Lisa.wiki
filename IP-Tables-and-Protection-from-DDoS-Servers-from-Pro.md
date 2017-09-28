@@ -5,10 +5,10 @@ Option # 1: Prohibition of entry from outside countries
 
 * To facilitate the Polish developers made a script.
 * [Download it] Be sure to configure the countries inside the script!
-* Create the folder / root / ddos
-* Enter: chmod + x count.sh
+* Create the folder /root/ddos
+* Enter: chmod +x count.sh
 * We can configure the countries for which we deny the connection, they are configured in the file itself, open and edit.
-* Enter: cd / root / ddos && ./count.sh
+* Enter: cd /root/ddos && ./count.sh
 * Started, the script made changes to the IPtables
 
 P.S: from personal experience I know that in most cases, they are milking from Asia, mainly China (the cheapest servers for a botnet)
@@ -25,3 +25,31 @@ Option # 2: Configuring connections
 * But on the port mysql I would advise to put
 * Type: iptables -A INPUT -p tcp --syn --dport 3306 -m connlimit --connlimit-above 30 -j REJECT
 
+Option # 3: Setting rules
+
+* Rules for IP Tables on the Internet a lot, but not all you need.
+* I used the rules with allcheats, which were created specifically for the la2 server.
+
+`#!/bin/sh
+IPT=/sbin/iptables
+UNIPORTS="1024:65535"
+INET_IFACE="eth0"
+
+$IPT -F
+$IPT -X
+$IPT -A INPUT -i lo -j ACCEPT
+$IPT -A OUTPUT -o lo -j ACCEPT
+$IPT -A OUTPUT -o eth0 -j ACCEPT
+$IPT -A INPUT -i eth0 -p tcp --dport 22 -j ACCEPT
+$IPT -A INPUT -i eth0 -p tcp --dport 2106 -j ACCEPT
+$IPT -A INPUT -i eth0 -p tcp --dport 3306 -j ACCEPT
+$IPT -A INPUT -i eth0 -p tcp --dport 7777 -j ACCEPT
+$IPT -A INPUT -p ICMP -i eth0 -j ACCEPT
+$IPT -A INPUT -p tcp -m tcp -i $INET_IFACE --dport 1024:65353 --sport 53 -j ACCE
+PT
+$IPT -A INPUT -p tcp -m tcp -m multiport -i $INET_IFACE --dport 1024:65535 -j AC
+CEPT --sports 80,443 ! --syn
+$IPT -A INPUT -p tcp -m tcp -i $INET_IFACE --dport 1024:65535 --sport 21 -j ACCE
+PT ! --syn
+$IPT -A INPUT -i eth0 -p tcp --dport 2106 -m state --state NEW -m connlimit --connlimit-above 20 -j REJECT
+$IPT -P INPUT DROP`
